@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="en">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-666871109"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'AW-666871109');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>About | Love Bistro</title>
@@ -389,6 +397,7 @@ h1,h2,h3,h4,.h2{text-wrap:balance}p,li,dd,dt,td,th,caption,figcaption,.lead{text
 </template>
 <script src="/runtime.js"></script>
 <script>
+if (window.LB) {
 LB.define("ModernNav", function (DCLogic) {
 
 class Component extends DCLogic {
@@ -426,6 +435,7 @@ class Component extends DCLogic {
 return Component;
 });
 LB.mount(document.getElementById('app'), "ModernAbout", {});
+}
 </script>
 </body>
 </html>
