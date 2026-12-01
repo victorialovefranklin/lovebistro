@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Community Data | Love Bistro</title>
+<meta name="description" content="Explore food insecurity, child hunger and poverty across seven Middle Tennessee counties with an interactive map and charts.">
+<link rel="canonical" href="https://lovebistro.org/community-data">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Love Bistro">
+<meta property="og:title" content="Community Data | Love Bistro">
+<meta property="og:description" content="Explore food insecurity, child hunger and poverty across seven Middle Tennessee counties with an interactive map and charts.">
+<meta property="og:url" content="https://lovebistro.org/community-data">
+<meta property="og:image" content="https://lovebistro.org/social-card.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+html{-webkit-text-size-adjust:100%}img{max-width:100%}
+body{margin:0}.btn{border-radius:999px !important;font-family:Inter,sans-serif !important;font-weight:600 !important;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.wrap{max-width:1160px}
+h1,h2,h3,h4,.h2{text-wrap:balance}p,li,dd,dt,td,th,caption,figcaption,.lead{text-wrap:pretty}
+body{margin:0}.btn{border-radius:999px !important;font-family:Inter,sans-serif !important;font-weight:600 !important;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.wrap{max-width:1160px}
+h1,h2,h3,h4,.h2{text-wrap:balance}p,li,dd,dt,td,th,caption,figcaption,.lead{text-wrap:pretty}.fh{margin:0 0 16px;font:700 13px/1 Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9BD48A}.fl{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px;font-size:15px;color:#D4D4D4}.fl a{color:#FFFFFF;text-decoration:none}.fl a:hover,.fs:hover{color:#9BD48A}.fs{color:#A3A3A3;text-decoration:none}@media (max-width:760px){footer [style*='grid-template-columns']{grid-template-columns:1fr 1fr !important}}
+
+body{margin:0;background:#fff}
+a{color: #111111}a:hover{color:#2E7D32}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.eyebrow{display:inline-block;font:600 13px/1 Inter,sans-serif;letter-spacing:.02em;text-transform:none;color:#2E7D32;border:1px solid currentColor;border-radius:999px;padding:7px 14px;margin:0 0 20px}
+.h2{font:700 clamp(30px,3.6vw,46px)/1.08 'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-.035em;margin:0 0 20px;color: #111111}
+.lead{font:400 18px/1.65 Inter,sans-serif;color: #111111;margin:0}
+.ph{color:#7A5A1E;font-weight:700}
+.sel{display:flex;flex-direction:column;gap:6px;font-size:13px;font-weight:700;color: #111111;flex:1 1 160px}
+.sel select{min-height:44px;border:1px solid #E5E9E3;background:#fff;padding:0 12px;font:500 15px Inter,sans-serif;color: #111111}
+.kpi{border:1px solid #E5E9E3;padding:24px;display:flex;flex-direction:column;gap:10px}
+td,th{padding:14px 12px;text-align:left;border-bottom:1px solid #E5E9E3;font-size:15px}
+.btn{border-radius:999px !important;font-family:Inter,sans-serif !important;font-weight:600 !important;transition:transform .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.wrap{max-width:1160px}
+h1,h2,h3,h4,.h2{text-wrap:balance}p,li,dd,dt,td,th,caption,figcaption,.lead{text-wrap:pretty}
+</style>
+</head>
+<body>
+<div id="app">
+<div style="font-family: Inter, sans-serif; color: #111111; background: #FFFFFF; width: 100%">
+
+<header style="font-family: Inter, sans-serif; color: #111111; background: #FFFFFF; border-bottom: 1px solid #E5E9E3; width: 100%; box-shadow: 0 1px 12px rgba(20,24,27,.04)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="/" style="display: block; line-height: 0"><img src="/love-bistro-logo.png" alt="Love Bistro: Beyond Food, home" style="height: 68px; width: auto; display: block"></a>
+<nav aria-label="Primary" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 4px; font-size: 15px; font-weight: 500">
+
+
+<a href="/" style="color: #111111; text-decoration: none; padding: 10px 14px; border-radius: 999px">Home</a>
+
+
+<a href="/about" style="color: #111111; text-decoration: none; padding: 10px 14px; border-radius: 999px">About</a>
+
+
+<a href="/programs" style="color: #111111; text-decoration: none; padding: 10px 14px; border-radius: 999px">Programs</a>
+
+
+<a href="/farmers-market" style="color: #111111; text-decoration: none; padding: 10px 14px; border-radius: 999px">Farmers Market</a>
+
+<a href="/community-data" aria-current="page" style="color: #111111; text-decoration: none; font-weight: 700; background: #EAF4E6; color: #2E7D32; border-radius: 999px; padding: 10px 14px">Community Data</a>
+
+
+
+<a href="/partnerships" style="color: #111111; text-decoration: none; padding: 10px 14px; border-radius: 999px">Partnerships</a>
+
+
+<a href="/get-involved" style="color: #111111; text-decoration: none; padding: 10px 14px; border-radius: 999px">Get Involved</a>
+
+<a href="/donate" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; background: #2E7D32; color: #FFFFFF; font-weight: 600; text-decoration: none; border-radius: 999px">Donate</a>
+</nav>
+</div>
+</header>
+
+
+<section style="padding: 88px 0 72px; border-bottom: 1px solid #E5E9E3">
+<div class="wrap">
+<p class="eyebrow">Community Data</p>
+<h1 style="font: 700 clamp(48px,7vw,96px)/1 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -.035em; margin: 0 0 28px">Measuring What Matters.</h1>
+<p class="lead" style="max-width: 780px; font-size: 21px">Explore food insecurity, child hunger and poverty across seven Middle Tennessee counties. Pick a county or an indicator and every chart, map and summary updates together.</p>
+</div>
+</section>
+
+<section style="padding: 48px 0; background: rgba(46, 125, 50, 0.03)">
+<div class="wrap">
+<form aria-label="Dashboard filters" style="display: flex; flex-wrap: wrap; gap: 14px">
+<label class="sel">Geography<select><option selected value="All counties">All counties</option><option value="Bedford County">Bedford County</option><option value="Coffee County">Coffee County</option><option value="Davidson County">Davidson County</option><option value="Montgomery County">Montgomery County</option><option value="Rutherford County">Rutherford County</option><option value="Williamson County">Williamson County</option><option value="Wilson County">Wilson County</option></select></label>
+<label class="sel">Indicator<select><option selected value="fi">Food insecurity rate</option><option value="cfi">Child food insecurity rate</option><option value="pov">Poverty rate</option></select></label>
+<label class="sel">Population<select><option selected value="all">All populations</option><option value="children">Children</option></select></label>
+<div class="sel">Year<p style="margin: 0; min-height: 44px; display: flex; align-items: center; font: 500 15px Inter, sans-serif; color: #111111">2024, most recent</p></div>
+</form>
+<div aria-live="polite" style="margin-top: 32px; padding-top: 24px; border-top: 1px solid #CFD8CB">
+<p style="margin: 0 0 6px; font: 600 13px/1 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #2E7D32">Summary of findings</p>
+<h2 style="margin: 0 0 16px; font: 700 28px/1.2 'Plus Jakarta Sans', Inter, sans-serif; color: #111111">All seven counties: food insecurity rate</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 17px; line-height: 1.55; color: #111111; max-width: 920px">
+<li>About 264,000 people across the seven counties faced food insecurity in 2024, including 80,580 children.</li><li>Food insecurity rate ranged from 10.0% in Williamson to 18.6% in Coffee.</li><li>2 of the seven counties were above the Tennessee rate of 16.3%: Bedford, Coffee.</li><li>Davidson had the most people facing food insecurity: 112,860, about 43% of the seven-county total.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section style="padding: 80px 0">
+<div class="wrap">
+<p class="eyebrow">Community Need</p>
+<h2 class="h2">Food insecurity across seven Middle Tennessee counties.</h2>
+<p class="lead" style="margin-bottom: 32px">Choose a county on the map or in the Geography filter. Every figure on this page updates together.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+<figure style="flex: 3 1 480px; min-width: 0; margin: 0">
+<svg viewBox="0 0 640 600" role="img" aria-label="Map of seven Middle Tennessee counties shaded by Food insecurity rate" style="display: block; width: 100%; height: auto">
+<rect width="640" height="600" fill="#F7F9F6" />
+<g fill="#FFFFFF" stroke="#DDE3DA" stroke-width="1"><path d="M171.7,509L186.7,508.5L197.2,500.5L228.3,510.4L240.9,520L251.3,516.4L262.8,522.2L268.3,557.2L283.2,563.5L287.9,554.7L293.5,577.5L289.1,684.6L168.4,680.6L163.8,680.2L167.9,631.4L173.9,615.9L165.8,611.7L168.4,590.4L169.1,529.7Z" /><path d="M470.6,150.5L474.1,146.1L475.3,108.8L484.4,109.5L487.9,95.2L499.3,97.3L507.2,112.2L566.5,119.7L565.3,131.6L548.2,137L534.5,147.5L516.2,170.9L494.6,152.6L482,154.9L480.8,167.1Z" /><path d="M27.4,437.4L50.7,420.5L63.3,429.8L92,436.4L130.2,419.3L126.4,448.8L136.5,462.8L146.9,466L150,489.1L144.1,504.3L133.7,499.4L94.5,498.5L94.3,513.1L74.6,515.2L72.2,521.6L53.7,521.3L43.6,506.2L30.9,503.6L31.1,491.4L8.1,486.9L16.4,478.3L18.9,461.7L29.5,453.7Z" /><path d="M566.5,119.7L614.4,125.1L608.8,174L614.5,186.8L630.5,193.9L621.4,235.7L611.1,237L603.1,250.6L588.3,241.8L588.3,249.3L573.4,244.2L564.2,253.4L541.3,253.7L516.2,170.9L534.5,147.5L548.2,137L565.3,131.6Z" /><path d="M-69.1,141.9L-41.9,149.9L-19.1,152.7L1.5,147.3L14.3,137.7L54.2,138.7L55.2,148.9L79.1,152L75.1,185.8L61,213.8L55.4,205.5L30.3,203.7L0.8,187.3L-24.4,190.6L-60.9,185.8L-61.5,158.3Z" /><path d="M61,213.8L75.1,185.8L79.1,152L145.2,161.7L150.9,158.1L164.6,157.6L193.1,165L191.8,178.3L180.3,187.3L189.3,192.5L181.2,201.9L193.6,215.9L189,224.7L182.7,266L175.4,301.5L70.1,286.8L65.3,229.4Z" /><path d="M-71.1,354.2L-67.5,344.4L-51.4,345.7L-33.3,359.7L-21.6,347L10.6,346.5L1.3,415.6L27.4,437.4L29.5,453.7L18.9,461.7L16.4,478.3L8.1,486.9L-19.5,485.8L-79.8,497.1L-85.8,508.9L-97.2,500.2L-79.6,485.6L-74.7,473.2L-93.4,430.4L-87.3,415.2L-91.5,392.8L-77.3,375.4Z" /><path d="M130.2,419.3L165.1,394L171.4,344.2L228.6,366.6L289.3,395.3L310,402.6L299.6,406.6L294.6,451.6L287.5,474L263,498.2L252.6,502.8L251.3,516.4L240.9,520L228.3,510.4L197.2,500.5L186.7,508.5L171.7,509L144.1,504.3L150,489.1L146.9,466L136.5,462.8L126.4,448.8Z" /><path d="M596.4,351L640,346.9L661.9,354.3L687.2,368.4L683.8,382L690.7,384.7L686.2,402.7L689.8,438.3L702.6,471.8L686.5,472.5L655.4,473.7L617.3,483.2L600,475.8L576.9,456.2L574.6,437.8L565.4,421.9L560.8,401.6L587.2,357.8Z" /><path d="M381.1,37.1L399.3,29.8L430,30.6L494.8,35.2L487.9,95.2L484.4,109.5L475.3,108.8L474.1,146.1L470.6,150.5L464.9,164.4L445.5,164.6L450,157.5L439.8,149L436.3,165.3L417,155L396.3,169.5L387.2,160.6L371.1,190.4L356.2,186.6L356.3,173.3L331.4,151.8L320.1,126.9L322.5,121.5L339.5,126.4L353.4,101.4L359.2,76.3Z" /><path d="M626.7,42.3L722.3,44.7L738.2,43.2L783.7,39.9L789.4,39.5L792.9,60.5L787.4,77.2L770.3,78.7L753.3,87.9L736.2,90.7L724.9,108.1L720.5,128.1L695.2,101.5L656.5,91.8L654.2,81.6L633.7,83.7L618.9,90.5Z" /><path d="M541.3,253.7L564.2,253.4L573.4,244.2L588.3,249.3L588.3,241.8L603.1,250.6L611.1,237L621.4,235.7L631.8,256.7L649,255.3L660.4,262L673.1,281.6L667.4,299L675.6,334.2L665.3,344.4L676.8,345.4L661.9,354.3L640,346.9L596.4,351L595.2,343.9L560.8,306.3L555.1,303.2Z" /><path d="M-95,13.1L-25.8,20.2L-27.1,32.1L22.9,31.6L40,31.6L54.2,138.7L14.3,137.7L1.5,147.3L-19.1,152.7L-41.9,149.9L-69.1,141.9L-72.5,139.1L-94.6,105.7L-91.9,84.7L-84.6,63.2Z" /><path d="M-60.9,185.8L-24.4,190.6L0.8,187.3L30.3,203.7L55.4,205.5L61,213.8L65.3,229.4L70.1,286.8L70,296L45.7,304.7L29.5,316.7L14.5,320.2L10.6,346.5L-21.6,347L-33.3,359.7L-51.4,345.7L-67.5,344.4L-60.4,334.7L-55.3,307.3L-82.7,302.4L-86,294.5L-78.6,270.2L-51.5,230.4L-50.1,218.6Z" /><path d="M207.2,32.3L224.2,32.1L318.6,30.6L373.2,29.6L381.1,37.1L359.2,76.3L353.4,101.4L339.5,126.4L322.5,121.5L320.1,126.9L298.3,148.5L275.6,133L269.9,135.3L245.9,140.5L240.3,131.3L204,105.8L205.6,68.5L201.1,63.4Z" /><path d="M53.7,521.3L72.2,521.6L74.6,515.2L94.3,513.1L94.5,498.5L133.7,499.4L144.1,504.3L171.7,509L169.1,529.7L168.4,590.4L165.8,611.7L173.9,615.9L167.9,631.4L163.8,680.2L40.8,676.8L46.9,655.5L46.3,622.2L52.4,603.3Z" /><path d="M630.5,193.9L676.3,203.3L708.2,191.6L720.7,177L720.7,168.2L732.1,167.4L734.5,184L744.8,194.1L774.6,201.1L775.8,208.2L813.6,226.6L841.1,229.4L846.9,231.7L829.8,247.4L800.1,247L801.4,265.3L794.7,295.2L779.8,289.9L780.8,274.6L717.7,255L700.5,258.5L691.4,271.4L684.5,269.4L673.1,281.6L660.4,262L649,255.3L631.8,256.7L621.4,235.7Z" /><path d="M476.4,550.7L508.8,539.5L548.1,547L559.6,558.2L567.7,557.2L588.6,568.4L601.3,594.5L604.8,595.5L603.8,687.1L459.8,685.9L457.5,685.9L457.6,632.4L462.4,589.6L477.5,565.6Z" /><path d="M601.3,594.5L617.5,587L644.1,597.5L659.2,587.9L653.3,568.3L670.7,561.8L701.8,556.2L703,560.6L739,578.4L753,593.9L757.8,623.8L756.7,634.3L766,647.5L758,666.2L730.3,688.7L687.3,688.6L603.8,687.1L604.8,595.5Z" /><path d="M10.6,346.5L14.5,320.2L29.5,316.7L45.7,304.7L70,296L70.1,286.8L175.4,301.5L171.4,344.2L165.1,394L130.2,419.3L92,436.4L63.3,429.8L50.7,420.5L27.4,437.4L1.3,415.6Z" /><path d="M588.6,568.4L590.8,552.1L598.9,545L595.4,507.4L600,475.8L617.3,483.2L655.4,473.7L686.5,472.5L709.6,490.1L709.7,511.8L725.9,521.9L719.1,540.9L701.8,556.2L670.7,561.8L653.3,568.3L659.2,587.9L644.1,597.5L617.5,587L601.3,594.5Z" /><path d="M390.9,542.2L402.5,539.5L407.1,548.7L424.4,556.6L427.9,545.4L440.6,545.1L477.6,519.8L469.5,529.6L481,545.3L476.4,550.7L477.5,565.6L462.4,589.6L457.6,632.4L441.4,631.6L441.5,614.7L433.5,589.5L411.6,566.7L390.8,559.1Z" /><path d="M511.5,305.9L533.3,301.5L555.1,303.2L560.8,306.3L595.2,343.9L596.4,351L587.2,357.8L560.8,401.6L565.4,421.9L548.1,428.7L513.6,421.2L494.1,404.5L499.8,381.2L505.7,333.3L514.9,321.5Z" /><path d="M-91.8,521L-76.8,520.3L-85.8,508.9L-79.8,497.1L-19.5,485.8L8.1,486.9L31.1,491.4L30.9,503.6L43.6,506.2L53.7,521.3L52.4,603.3L46.3,622.2L46.9,655.5L40.8,676.8L-82.2,673.8L-78.7,559.6L-90.3,557.6L-85.2,537.4Z" /><path d="M614.4,125.1L618.9,90.5L633.7,83.7L654.2,81.6L656.5,91.8L695.2,101.5L720.5,128.1L720.7,168.2L720.7,177L708.2,191.6L676.3,203.3L630.5,193.9L614.5,186.8L608.8,174Z" /><path d="M293.5,577.5L318.9,581.7L335.3,565.2L366.6,552.9L366.7,538L390.9,542.2L390.8,559.1L411.6,566.7L433.5,589.5L441.5,614.7L441.4,631.6L457.6,632.4L457.5,685.9L306.5,684.8L289.1,684.6Z" /><path d="M310,402.6L339.9,401.5L354.8,411.1L346.2,487.7L348.4,510.1L360.9,537.3L366.7,538L366.6,552.9L335.3,565.2L318.9,581.7L293.5,577.5L287.9,554.7L283.2,563.5L268.3,557.2L262.8,522.2L251.3,516.4L252.6,502.8L263,498.2L287.5,474L294.6,451.6L299.6,406.6Z" /><path d="M494.8,35.2L567.6,39.7L626.7,42.3L618.9,90.5L614.4,125.1L566.5,119.7L507.2,112.2L499.3,97.3L487.9,95.2Z" /><path d="M204,105.8L240.3,131.3L245.9,140.5L269.9,135.3L272.1,141.8L246.4,197.2L241.5,235.4L228.7,248.9L224,268.2L182.7,266L189,224.7L193.6,215.9L181.2,201.9L189.3,192.5L180.3,187.3L191.8,178.3L193.1,165L164.6,157.6L150.9,158.1L153.4,145.2L185.7,118.2L194.7,121Z" /></g>
+<path d="M477.6,519.8L482.3,483.5L481.3,433L481.4,410.6L494.1,404.5L513.6,421.2L548.1,428.7L565.4,421.9L574.6,437.8L576.9,456.2L600,475.8L595.4,507.4L598.9,545L590.8,552.1L588.6,568.4L567.7,557.2L559.6,558.2L548.1,547L508.8,539.5L476.4,550.7L481,545.3L469.5,529.6Z" fill="#2E7D32" stroke="#111111" stroke-width="1.2" style="cursor: pointer"><title>Coffee County</title></path><path d="M175.4,301.5L182.7,266L224,268.2L228.3,290.3L264.1,265.5L307.6,272.3L362.4,299.9L360,320.5L366.7,344.3L364.2,370.1L348.2,369.6L335.3,396.7L339.9,401.5L310,402.6L289.3,395.3L228.6,366.6L171.4,344.2Z" fill="#E3F0DE" stroke="#111111" stroke-width="1.2" style="cursor: pointer"><title>Williamson County</title></path><path d="M269.9,135.3L275.6,133L298.3,148.5L320.1,126.9L331.4,151.8L356.3,173.3L356.2,186.6L371.1,190.4L377.8,218.6L391.4,231.9L395.9,247.8L392.4,264.8L386.7,253.2L378.6,273.5L364.8,284.3L362.4,299.9L307.6,272.3L264.1,265.5L228.3,290.3L224,268.2L228.7,248.9L241.5,235.4L246.4,197.2L272.1,141.8Z" fill="#5FA75A" stroke="#111111" stroke-width="1.2" style="cursor: pointer"><title>Davidson County</title></path><path d="M371.1,190.4L387.2,160.6L396.3,169.5L417,155L436.3,165.3L439.8,149L450,157.5L445.5,164.6L464.9,164.4L470.6,150.5L480.8,167.1L482,154.9L494.6,152.6L516.2,170.9L541.3,253.7L555.1,303.2L533.3,301.5L511.5,305.9L509.2,302.1L479.4,303.1L456.4,293.5L395.9,247.8L391.4,231.9L377.8,218.6Z" fill="#A9D39C" stroke="#111111" stroke-width="1.2" style="cursor: pointer"><title>Wilson County</title></path><path d="M362.4,299.9L364.8,284.3L378.6,273.5L386.7,253.2L392.4,264.8L395.9,247.8L456.4,293.5L479.4,303.1L509.2,302.1L511.5,305.9L514.9,321.5L505.7,333.3L499.8,381.2L494.1,404.5L481.4,410.6L481.3,433L450.3,420L427.2,436.2L423.8,424.7L401.9,422.5L395.1,410.3L356,405L354.8,411.1L339.9,401.5L335.3,396.7L348.2,369.6L364.2,370.1L366.7,344.3L360,320.5Z" fill="#A9D39C" stroke="#111111" stroke-width="1.2" style="cursor: pointer"><title>Rutherford County</title></path><path d="M40,31.6L136.7,31.7L207.2,32.3L201.1,63.4L205.6,68.5L204,105.8L194.7,121L185.7,118.2L153.4,145.2L150.9,158.1L145.2,161.7L79.1,152L55.2,148.9L54.2,138.7Z" fill="#5FA75A" stroke="#111111" stroke-width="1.2" style="cursor: pointer"><title>Montgomery County</title></path><path d="M354.8,411.1L356,405L395.1,410.3L401.9,422.5L423.8,424.7L427.2,436.2L450.3,420L481.3,433L482.3,483.5L477.6,519.8L440.6,545.1L427.9,545.4L424.4,556.6L407.1,548.7L402.5,539.5L390.9,542.2L366.7,538L360.9,537.3L348.4,510.1L346.2,487.7Z" fill="#2E7D32" stroke="#111111" stroke-width="1.2" style="cursor: pointer"><title>Bedford County</title></path>
+<g font-family="'Plus Jakarta Sans', Inter, sans-serif" font-weight="800" font-size="14" text-anchor="middle" style="pointer-events: none"><text x="535.7" y="488.8" fill="#FFFFFF">COFFEE</text><text x="272.9" y="328.3" fill="#111111">WILLIAMSON</text><text x="310.2" y="219.8" fill="#FFFFFF">DAVIDSON</text><text x="465.4" y="227.1" fill="#111111">WILSON</text><text x="427" y="349.4" fill="#111111">RUTHERFORD</text><text x="121.8" y="88.6" fill="#FFFFFF">MONTGOMERY</text><text x="412.4" y="479.4" fill="#FFFFFF">BEDFORD</text></g>
+</svg>
+<figcaption style="padding-top: 12px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; font-size: 13px; color: #111111">
+<span style="font-weight: 600">Food insecurity rate, 2024</span>
+<span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #E3F0DE; border: 1px solid #111111"></span>10.0% to 12.2%</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #A9D39C; border: 1px solid #111111"></span>12.2% to 14.3%</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #5FA75A; border: 1px solid #111111"></span>14.3% to 16.5%</span><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: #2E7D32; border: 1px solid #111111"></span>16.5% to 18.6%</span>
+<span>County boundaries: U.S. Census Bureau (via us-atlas)</span>
+</figcaption>
+</figure>
+<div style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<h3 style="font: 700 22px/1.25 'Plus Jakarta Sans', Inter, sans-serif; margin: 0 0 14px; color: #111111; margin: 0">All seven counties</h3>
+
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+<div style="border-top: 3px solid #2E7D32; padding-top: 14px"><p style="font: 700 36px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; margin: 0 0 6px; font-variant-numeric: tabular-nums">264,000</p><p style="margin: 0; font-size: 14px; line-height: 1.4; color: #111111">People facing food insecurity</p></div>
+<div style="border-top: 3px solid #2E7D32; padding-top: 14px"><p style="font: 700 36px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; margin: 0 0 6px; font-variant-numeric: tabular-nums">80,580</p><p style="margin: 0; font-size: 14px; line-height: 1.4; color: #111111">Children facing food insecurity</p></div>
+</div>
+<dl style="margin: 0; display: flex; flex-direction: column">
+<div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #E5E9E3"><dt style="font-size: 15px; color: #111111">Food insecurity, by county</dt><dd style="margin: 0; font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">10.0% to 18.6%</dd></div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #E5E9E3"><dt style="font-size: 15px; color: #111111">Child food insecurity, by county</dt><dd style="margin: 0; font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">9.9% to 23.0%</dd></div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #E5E9E3"><dt style="font-size: 15px; color: #111111">Poverty rate, by county</dt><dd style="margin: 0; font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">4.6% to 17.4%</dd></div><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #E5E9E3"><dt style="font-size: 15px; color: #111111">Combined population, July 2024</dt><dd style="margin: 0; font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">1.9 million</dd></div>
+</dl>
+<div>
+<p style="margin: 0 0 8px; font: 600 13px/1 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #2E7D32">Benchmarks, 2024</p>
+<table style="width: 100%; border-collapse: collapse; font-size: 14px; color: #111111">
+<thead><tr><th scope="col" style="padding: 6px 0; font-size: 13px; font-weight: 600; text-align: left; border-bottom: 1px solid #E5E9E3"></th><th scope="col" style="padding: 6px 0; font-size: 13px; font-weight: 600; text-align: right; border-bottom: 1px solid #E5E9E3">Overall</th><th scope="col" style="padding: 6px 0; font-size: 13px; font-weight: 600; text-align: right; border-bottom: 1px solid #E5E9E3">Children</th></tr></thead>
+<tbody><tr><td style="padding: 6px 0; border-bottom: 1px solid #E5E9E3">Tennessee</td><td style="padding: 6px 0; text-align: right; border-bottom: 1px solid #E5E9E3">16.3%</td><td style="padding: 6px 0; text-align: right; border-bottom: 1px solid #E5E9E3">22.0%</td></tr>
+<tr><td style="padding: 6px 0; border-bottom: none">United States</td><td style="padding: 6px 0; text-align: right; border-bottom: none">15.5%</td><td style="padding: 6px 0; text-align: right; border-bottom: none">20.9%</td></tr></tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 80px 0; border-top: 1px solid #E5E9E3">
+<div class="wrap">
+<p class="eyebrow">County Comparison</p>
+<h2 class="h2">How Middle Tennessee counties compare.</h2>
+<p class="lead" style="margin-bottom: 36px">In 2024, food insecurity across these counties ranged from 10.0% in Williamson to 18.6% in Coffee.</p>
+<figure style="margin: 0 0 48px; max-width: 820px">
+<figcaption style="margin: 0 0 18px; font: 700 18px/1.3 'Plus Jakarta Sans', Inter, sans-serif; color: #111111">Food insecurity rate by county, 2024</figcaption>
+<div role="img" aria-label="Food insecurity rate by county, 2024: Coffee 18.6%, Bedford 16.7%, Davidson 15.8%, Montgomery 15.6%, Rutherford 13.8%, Wilson 12.2%, Williamson 10.0%." style="position: relative">
+<div aria-hidden="true" style="display: flex; flex-direction: column; gap: 12px">
+<div style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: 400">Coffee</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: 93.0%; background: #2E7D32; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">18.6%</span>
+</div><div style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: 400">Bedford</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: 83.5%; background: #2E7D32; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">16.7%</span>
+</div><div style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: 400">Davidson</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: 79.0%; background: #2E7D32; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">15.8%</span>
+</div><div style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: 400">Montgomery</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: 78.0%; background: #2E7D32; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">15.6%</span>
+</div><div style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: 400">Rutherford</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: 69.0%; background: #2E7D32; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">13.8%</span>
+</div><div style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: 400">Wilson</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: 61.0%; background: #2E7D32; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">12.2%</span>
+</div><div style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: 400">Williamson</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: 50.0%; background: #2E7D32; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">10.0%</span>
+</div>
+</div>
+<div aria-hidden="true" style="position: absolute; top: -6px; bottom: -6px; left: calc(122px + (100% - 190px) * 0.8150); border-left: 2px dashed #111111"></div>
+</div>
+<p style="margin: 14px 0 0; font-size: 14px; color: #111111">Dashed line: Tennessee rate, 16.3%. Scale runs from 0% to 20%. Click a bar to select that county.</p>
+</figure>
+<div style="overflow-x: auto">
+<table style="width: 100%; min-width: 760px; border-collapse: collapse; font: 400 15px/1.4 Inter, sans-serif; color: #111111">
+<caption style="text-align: left; padding: 0 0 12px; font: 700 18px/1.3 'Plus Jakarta Sans', Inter, sans-serif">All seven counties, Tennessee and the United States (2024)</caption>
+<thead><tr><th scope="col">Area</th><th scope="col" style="text-align: right">Food insecurity</th><th scope="col" style="text-align: right">Child food insecurity</th><th scope="col" style="text-align: right">Poverty rate</th><th scope="col" style="text-align: right">Food-insecure people</th><th scope="col" style="text-align: right">Population</th></tr></thead>
+<tbody>
+<tr style="background: transparent; font-weight: 400; cursor: pointer"><td>Coffee County</td><td style="text-align: right">18.6%</td><td style="text-align: right">23.0%</td><td style="text-align: right">17.4%</td><td style="text-align: right">11,100</td><td style="text-align: right">61,285</td></tr><tr style="background: transparent; font-weight: 400; cursor: pointer"><td>Bedford County</td><td style="text-align: right">16.7%</td><td style="text-align: right">22.9%</td><td style="text-align: right">12.6%</td><td style="text-align: right">8,730</td><td style="text-align: right">54,228</td></tr><tr style="background: transparent; font-weight: 400; cursor: pointer"><td>Davidson County</td><td style="text-align: right">15.8%</td><td style="text-align: right">21.9%</td><td style="text-align: right">13.9%</td><td style="text-align: right">112,860</td><td style="text-align: right">729,505</td></tr><tr style="background: transparent; font-weight: 400; cursor: pointer"><td>Montgomery County</td><td style="text-align: right">15.6%</td><td style="text-align: right">21.3%</td><td style="text-align: right">11.3%</td><td style="text-align: right">36,440</td><td style="text-align: right">246,025</td></tr><tr style="background: transparent; font-weight: 400; cursor: pointer"><td>Rutherford County</td><td style="text-align: right">13.8%</td><td style="text-align: right">18.2%</td><td style="text-align: right">9.3%</td><td style="text-align: right">49,620</td><td style="text-align: right">376,996</td></tr><tr style="background: transparent; font-weight: 400; cursor: pointer"><td>Wilson County</td><td style="text-align: right">12.2%</td><td style="text-align: right">14.9%</td><td style="text-align: right">8.0%</td><td style="text-align: right">19,330</td><td style="text-align: right">169,948</td></tr><tr style="background: transparent; font-weight: 400; cursor: pointer"><td>Williamson County</td><td style="text-align: right">10.0%</td><td style="text-align: right">9.9%</td><td style="text-align: right">4.6%</td><td style="text-align: right">25,920</td><td style="text-align: right">269,136</td></tr><tr style="background: transparent; font-weight: 400; cursor: default"><td>Tennessee</td><td style="text-align: right">16.3%</td><td style="text-align: right">22.0%</td><td style="text-align: right">N/A</td><td style="text-align: right">N/A</td><td style="text-align: right">N/A</td></tr><tr style="background: transparent; font-weight: 400; cursor: default"><td>United States</td><td style="text-align: right">15.5%</td><td style="text-align: right">20.9%</td><td style="text-align: right">N/A</td><td style="text-align: right">N/A</td><td style="text-align: right">N/A</td></tr>
+</tbody>
+</table>
+</div>
+<p style="margin: 16px 0 0; font-size: 13px; line-height: 1.6; color: #111111">Sources: food insecurity and child food insecurity, Feeding America Map the Meal Gap 2026 (2024 data) via Vanderbilt University Medical Center, Healthy Communities Network; poverty rate, U.S. Census Bureau American Community Survey 5-year estimates, 2020–2024; population, U.S. Census Bureau Vintage 2024 estimates. N/A = not shown here.</p>
+</div>
+</section>
+
+<section style="padding: 80px 0; border-top: 1px solid #E5E9E3">
+<div class="wrap">
+<p class="eyebrow">From Our White Paper</p>
+<h2 class="h2">What the research shows.</h2>
+<p class="lead" style="max-width: none; margin-bottom: 40px; color: #111111; font-size: 20px">Hunger in our region is uneven, it is rising, and it follows learners from grade school into college.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 32px 40px">
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">29%</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">of Black residents in Davidson County faced food insecurity in 2024, nearly double the county rate.</p></div>
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">128,000</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">Nashville urban-core residents live in food desert areas, about 1 in 4.</p></div>
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">15.8%</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">Davidson County food insecurity in 2024, up from 10.4% in 2021.</p></div>
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">23%</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">of U.S. college students faced food insecurity in 2020, about 3.8 million.</p></div>
+</div>
+<p style="margin: 32px 0 0; font-size: 13px; line-height: 1.6; color: #111111">Sources: Feeding America data via Vanderbilt University Medical Center, Healthy Communities Network (2024); Metro Nashville Mayor’s Office of Economic Opportunity; U.S. Government Accountability Office, GAO-24-107074.</p>
+</div>
+</section>
+
+
+<footer style="font-family: Inter, sans-serif; background: #000000; color: #D4D4D4; width: 100%">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
+<div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; padding: 64px 0 56px; border-bottom: 1px solid #262626">
+<p style="margin: 0; max-width: 620px; font: 700 clamp(26px, 3vw, 36px)/1.15 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -.02em; color: #FFFFFF">Every meal has a purpose. <span style="color: #9BD48A">Every learner has potential.</span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/donate" class="btn" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2E7D32; color: #FFFFFF; text-decoration: none">Donate</a>
+<a href="/get-involved" class="btn" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none">Get Involved</a>
+</div>
+</div>
+<div style="display: grid; grid-template-columns: minmax(240px, 1.4fr) repeat(3, minmax(min(150px, 100%), 1fr)); gap: 40px; padding: 56px 0">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<img src="/love-bistro-logo.png" alt="Love Bistro: Beyond Food" style="height: 96px; width: auto; align-self: flex-start; filter: invert(1); mix-blend-mode: screen">
+<p style="margin: 0; font: 700 20px/1.3 'Plus Jakarta Sans', Inter, sans-serif; color: #FFFFFF">Nourish. <span style="color: #9BD48A">Educate.</span> Empower.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.6">A Nashville nonprofit connecting food security, nutrition and learning since 2021.</p>
+</div>
+<div><p class="fh">Explore</p><ul class="fl"><li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/programs">Programs</a></li><li><a href="/farmers-market">Farmers Market</a></li><li><a href="/community-data">Community Data</a></li></ul></div>
+<div><p class="fh">Take Part</p><ul class="fl"><li><a href="/get-involved">Get Involved</a></li><li><a href="/partnerships">Partnerships</a></li><li><a href="/donate">Donate</a></li></ul></div>
+<div><p class="fh">Contact</p><ul class="fl"><li><a href="mailto:infolovebistro@gmail.com">infolovebistro@gmail.com</a></li><li>Nashville, Tennessee</li><li>Tax-exempt nonprofit organization</li></ul></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 24px 0 32px; border-top: 1px solid #262626; font-size: 13px; color: #A3A3A3">
+<p style="margin: 0">© 2026 Love Bistro: Beyond Food. All rights reserved.</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 20px"><a class="fs" href="/about">Privacy Policy</a><a class="fs" href="/about">Accessibility</a><a class="fs" href="/about">Donation Policy</a></p>
+</div>
+</div>
+</footer>
+
+</div>
+</div>
+<template id="tpl-ModernNav">
+<header style="font-family: Inter, sans-serif; color: #111111; background: #FFFFFF; border-bottom: 1px solid #E5E9E3; width: 100%; box-shadow: 0 1px 12px rgba(20,24,27,.04)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 40px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 20px">
+<a href="/" style="display: block; line-height: 0"><img src="/love-bistro-logo.png" alt="Love Bistro: Beyond Food, home" style="height: 68px; width: auto; display: block"></a>
+<nav aria-label="Primary" style="display: flex; flex-wrap: wrap; align-items: center; gap: 6px 4px; font-size: 15px; font-weight: 500">
+<sc-for list="{{links}}" as="l" hint-placeholder-count="7">
+<sc-if value="{{l.on}}" hint-placeholder-val="{{false}}"><a href="{{l.href}}" aria-current="page" style="color: #111111; text-decoration: none; font-weight: 700; background: #EAF4E6; color: #2E7D32; border-radius: 999px; padding: 10px 14px">{{l.label}}</a></sc-if>
+<sc-if value="{{l.off}}" hint-placeholder-val="{{true}}"><a href="{{l.href}}" style="color: #111111; text-decoration: none; padding: 10px 14px; border-radius: 999px">{{l.label}}</a></sc-if>
+</sc-for>
+<a href="/donate" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; background: #2E7D32; color: #FFFFFF; font-weight: 600; text-decoration: none; border-radius: 999px">Donate</a>
+</nav>
+</div>
+</header>
+</template>
+<template id="tpl-ModernFooter">
+<footer style="font-family: Inter, sans-serif; background: #000000; color: #D4D4D4; width: 100%">
+<div style="max-width: 1200px; margin: 0 auto; padding: 0 40px; box-sizing: border-box">
+<sc-if value="{{showCta}}" hint-placeholder-val="{{true}}"><div style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 28px; padding: 64px 0 56px; border-bottom: 1px solid #262626">
+<p style="margin: 0; max-width: 620px; font: 700 clamp(26px, 3vw, 36px)/1.15 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -.02em; color: #FFFFFF">Every meal has a purpose. <span style="color: #9BD48A">Every learner has potential.</span></p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/donate" class="btn" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; background: #2E7D32; color: #FFFFFF; text-decoration: none">Donate</a>
+<a href="/get-involved" class="btn" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 26px; border: 1.5px solid #FFFFFF; color: #FFFFFF; text-decoration: none">Get Involved</a>
+</div>
+</div></sc-if>
+<div style="display: grid; grid-template-columns: minmax(240px, 1.4fr) repeat(3, minmax(min(150px, 100%), 1fr)); gap: 40px; padding: 56px 0">
+<div style="display: flex; flex-direction: column; gap: 16px">
+<img src="/love-bistro-logo.png" alt="Love Bistro: Beyond Food" style="height: 96px; width: auto; align-self: flex-start; filter: invert(1); mix-blend-mode: screen">
+<p style="margin: 0; font: 700 20px/1.3 'Plus Jakarta Sans', Inter, sans-serif; color: #FFFFFF">Nourish. <span style="color: #9BD48A">Educate.</span> Empower.</p>
+<p style="margin: 0; font-size: 14px; line-height: 1.6">A Nashville nonprofit connecting food security, nutrition and learning since 2021.</p>
+</div>
+<div><p class="fh">Explore</p><ul class="fl"><li><a href="/">Home</a></li><li><a href="/about">About</a></li><li><a href="/programs">Programs</a></li><li><a href="/farmers-market">Farmers Market</a></li><li><a href="/community-data">Community Data</a></li></ul></div>
+<div><p class="fh">Take Part</p><ul class="fl"><li><a href="/get-involved">Get Involved</a></li><li><a href="/partnerships">Partnerships</a></li><li><a href="/donate">Donate</a></li></ul></div>
+<div><p class="fh">Contact</p><ul class="fl"><li><a href="mailto:infolovebistro@gmail.com">infolovebistro@gmail.com</a></li><li>Nashville, Tennessee</li><li>Tax-exempt nonprofit organization</li></ul></div>
+</div>
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding: 24px 0 32px; border-top: 1px solid #262626; font-size: 13px; color: #A3A3A3">
+<p style="margin: 0">© 2026 Love Bistro: Beyond Food. All rights reserved.</p>
+<p style="margin: 0; display: flex; flex-wrap: wrap; gap: 20px"><a class="fs" href="/about">Privacy Policy</a><a class="fs" href="/about">Accessibility</a><a class="fs" href="/about">Donation Policy</a></p>
+</div>
+</div>
+</footer>
+</template>
+<template id="tpl-ModernImpact">
+<div style="font-family: Inter, sans-serif; color: #111111; background: #FFFFFF; width: 100%">
+<dc-import name="ModernNav" active="impact" hint-size="100%,101px"></dc-import>
+
+<section style="padding: 88px 0 72px; border-bottom: 1px solid #E5E9E3">
+<div class="wrap">
+<p class="eyebrow">Community Data</p>
+<h1 style="font: 700 clamp(48px,7vw,96px)/1 'Plus Jakarta Sans', Inter, sans-serif; letter-spacing: -.035em; margin: 0 0 28px">Measuring What Matters.</h1>
+<p class="lead" style="max-width: 780px; font-size: 21px">Explore food insecurity, child hunger and poverty across seven Middle Tennessee counties. Pick a county or an indicator and every chart, map and summary updates together.</p>
+</div>
+</section>
+
+<section style="padding: 48px 0; background: rgba(46, 125, 50, 0.03)">
+<div class="wrap">
+<form aria-label="Dashboard filters" style="display: flex; flex-wrap: wrap; gap: 14px">
+<label class="sel">Geography<select value="{{geo}}" onChange="{{pickGeo}}"><option value="All counties">All counties</option><option value="Bedford County">Bedford County</option><option value="Coffee County">Coffee County</option><option value="Davidson County">Davidson County</option><option value="Montgomery County">Montgomery County</option><option value="Rutherford County">Rutherford County</option><option value="Williamson County">Williamson County</option><option value="Wilson County">Wilson County</option></select></label>
+<label class="sel">Indicator<select value="{{ind}}" onChange="{{pickInd}}"><option value="fi">Food insecurity rate</option><option value="cfi">Child food insecurity rate</option><option value="pov">Poverty rate</option></select></label>
+<label class="sel">Population<select value="{{pop}}" onChange="{{pickPop}}"><option value="all">All populations</option><option value="children">Children</option></select></label>
+<div class="sel">Year<p style="margin: 0; min-height: 44px; display: flex; align-items: center; font: 500 15px Inter, sans-serif; color: #111111">2024, most recent</p></div>
+</form>
+<div aria-live="polite" style="margin-top: 32px; padding-top: 24px; border-top: 1px solid #CFD8CB">
+<p style="margin: 0 0 6px; font: 600 13px/1 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #2E7D32">Summary of findings</p>
+<h2 style="margin: 0 0 16px; font: 700 28px/1.2 'Plus Jakarta Sans', Inter, sans-serif; color: #111111">{{sum.title}}</h2>
+<ul style="margin: 0; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; font-size: 17px; line-height: 1.55; color: #111111; max-width: 920px">
+<sc-for list="{{sum.points}}" as="pt" hint-placeholder-count="3"><li>{{pt.text}}</li></sc-for>
+</ul>
+</div>
+</div>
+</section>
+
+<section style="padding: 80px 0">
+<div class="wrap">
+<p class="eyebrow">Community Need</p>
+<h2 class="h2">{{sel.heading}}</h2>
+<p class="lead" style="margin-bottom: 32px">Choose a county on the map or in the Geography filter. Every figure on this page updates together.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 40px">
+<figure style="flex: 3 1 480px; min-width: 0; margin: 0">
+<svg viewBox="0 0 640 600" role="img" aria-label="Map of seven Middle Tennessee counties shaded by {{indLabel}}" style="display: block; width: 100%; height: auto">
+<rect width="640" height="600" fill="#F7F9F6"></rect>
+<g fill="#FFFFFF" stroke="#DDE3DA" stroke-width="1"><path d="M171.7,509L186.7,508.5L197.2,500.5L228.3,510.4L240.9,520L251.3,516.4L262.8,522.2L268.3,557.2L283.2,563.5L287.9,554.7L293.5,577.5L289.1,684.6L168.4,680.6L163.8,680.2L167.9,631.4L173.9,615.9L165.8,611.7L168.4,590.4L169.1,529.7Z"></path><path d="M470.6,150.5L474.1,146.1L475.3,108.8L484.4,109.5L487.9,95.2L499.3,97.3L507.2,112.2L566.5,119.7L565.3,131.6L548.2,137L534.5,147.5L516.2,170.9L494.6,152.6L482,154.9L480.8,167.1Z"></path><path d="M27.4,437.4L50.7,420.5L63.3,429.8L92,436.4L130.2,419.3L126.4,448.8L136.5,462.8L146.9,466L150,489.1L144.1,504.3L133.7,499.4L94.5,498.5L94.3,513.1L74.6,515.2L72.2,521.6L53.7,521.3L43.6,506.2L30.9,503.6L31.1,491.4L8.1,486.9L16.4,478.3L18.9,461.7L29.5,453.7Z"></path><path d="M566.5,119.7L614.4,125.1L608.8,174L614.5,186.8L630.5,193.9L621.4,235.7L611.1,237L603.1,250.6L588.3,241.8L588.3,249.3L573.4,244.2L564.2,253.4L541.3,253.7L516.2,170.9L534.5,147.5L548.2,137L565.3,131.6Z"></path><path d="M-69.1,141.9L-41.9,149.9L-19.1,152.7L1.5,147.3L14.3,137.7L54.2,138.7L55.2,148.9L79.1,152L75.1,185.8L61,213.8L55.4,205.5L30.3,203.7L0.8,187.3L-24.4,190.6L-60.9,185.8L-61.5,158.3Z"></path><path d="M61,213.8L75.1,185.8L79.1,152L145.2,161.7L150.9,158.1L164.6,157.6L193.1,165L191.8,178.3L180.3,187.3L189.3,192.5L181.2,201.9L193.6,215.9L189,224.7L182.7,266L175.4,301.5L70.1,286.8L65.3,229.4Z"></path><path d="M-71.1,354.2L-67.5,344.4L-51.4,345.7L-33.3,359.7L-21.6,347L10.6,346.5L1.3,415.6L27.4,437.4L29.5,453.7L18.9,461.7L16.4,478.3L8.1,486.9L-19.5,485.8L-79.8,497.1L-85.8,508.9L-97.2,500.2L-79.6,485.6L-74.7,473.2L-93.4,430.4L-87.3,415.2L-91.5,392.8L-77.3,375.4Z"></path><path d="M130.2,419.3L165.1,394L171.4,344.2L228.6,366.6L289.3,395.3L310,402.6L299.6,406.6L294.6,451.6L287.5,474L263,498.2L252.6,502.8L251.3,516.4L240.9,520L228.3,510.4L197.2,500.5L186.7,508.5L171.7,509L144.1,504.3L150,489.1L146.9,466L136.5,462.8L126.4,448.8Z"></path><path d="M596.4,351L640,346.9L661.9,354.3L687.2,368.4L683.8,382L690.7,384.7L686.2,402.7L689.8,438.3L702.6,471.8L686.5,472.5L655.4,473.7L617.3,483.2L600,475.8L576.9,456.2L574.6,437.8L565.4,421.9L560.8,401.6L587.2,357.8Z"></path><path d="M381.1,37.1L399.3,29.8L430,30.6L494.8,35.2L487.9,95.2L484.4,109.5L475.3,108.8L474.1,146.1L470.6,150.5L464.9,164.4L445.5,164.6L450,157.5L439.8,149L436.3,165.3L417,155L396.3,169.5L387.2,160.6L371.1,190.4L356.2,186.6L356.3,173.3L331.4,151.8L320.1,126.9L322.5,121.5L339.5,126.4L353.4,101.4L359.2,76.3Z"></path><path d="M626.7,42.3L722.3,44.7L738.2,43.2L783.7,39.9L789.4,39.5L792.9,60.5L787.4,77.2L770.3,78.7L753.3,87.9L736.2,90.7L724.9,108.1L720.5,128.1L695.2,101.5L656.5,91.8L654.2,81.6L633.7,83.7L618.9,90.5Z"></path><path d="M541.3,253.7L564.2,253.4L573.4,244.2L588.3,249.3L588.3,241.8L603.1,250.6L611.1,237L621.4,235.7L631.8,256.7L649,255.3L660.4,262L673.1,281.6L667.4,299L675.6,334.2L665.3,344.4L676.8,345.4L661.9,354.3L640,346.9L596.4,351L595.2,343.9L560.8,306.3L555.1,303.2Z"></path><path d="M-95,13.1L-25.8,20.2L-27.1,32.1L22.9,31.6L40,31.6L54.2,138.7L14.3,137.7L1.5,147.3L-19.1,152.7L-41.9,149.9L-69.1,141.9L-72.5,139.1L-94.6,105.7L-91.9,84.7L-84.6,63.2Z"></path><path d="M-60.9,185.8L-24.4,190.6L0.8,187.3L30.3,203.7L55.4,205.5L61,213.8L65.3,229.4L70.1,286.8L70,296L45.7,304.7L29.5,316.7L14.5,320.2L10.6,346.5L-21.6,347L-33.3,359.7L-51.4,345.7L-67.5,344.4L-60.4,334.7L-55.3,307.3L-82.7,302.4L-86,294.5L-78.6,270.2L-51.5,230.4L-50.1,218.6Z"></path><path d="M207.2,32.3L224.2,32.1L318.6,30.6L373.2,29.6L381.1,37.1L359.2,76.3L353.4,101.4L339.5,126.4L322.5,121.5L320.1,126.9L298.3,148.5L275.6,133L269.9,135.3L245.9,140.5L240.3,131.3L204,105.8L205.6,68.5L201.1,63.4Z"></path><path d="M53.7,521.3L72.2,521.6L74.6,515.2L94.3,513.1L94.5,498.5L133.7,499.4L144.1,504.3L171.7,509L169.1,529.7L168.4,590.4L165.8,611.7L173.9,615.9L167.9,631.4L163.8,680.2L40.8,676.8L46.9,655.5L46.3,622.2L52.4,603.3Z"></path><path d="M630.5,193.9L676.3,203.3L708.2,191.6L720.7,177L720.7,168.2L732.1,167.4L734.5,184L744.8,194.1L774.6,201.1L775.8,208.2L813.6,226.6L841.1,229.4L846.9,231.7L829.8,247.4L800.1,247L801.4,265.3L794.7,295.2L779.8,289.9L780.8,274.6L717.7,255L700.5,258.5L691.4,271.4L684.5,269.4L673.1,281.6L660.4,262L649,255.3L631.8,256.7L621.4,235.7Z"></path><path d="M476.4,550.7L508.8,539.5L548.1,547L559.6,558.2L567.7,557.2L588.6,568.4L601.3,594.5L604.8,595.5L603.8,687.1L459.8,685.9L457.5,685.9L457.6,632.4L462.4,589.6L477.5,565.6Z"></path><path d="M601.3,594.5L617.5,587L644.1,597.5L659.2,587.9L653.3,568.3L670.7,561.8L701.8,556.2L703,560.6L739,578.4L753,593.9L757.8,623.8L756.7,634.3L766,647.5L758,666.2L730.3,688.7L687.3,688.6L603.8,687.1L604.8,595.5Z"></path><path d="M10.6,346.5L14.5,320.2L29.5,316.7L45.7,304.7L70,296L70.1,286.8L175.4,301.5L171.4,344.2L165.1,394L130.2,419.3L92,436.4L63.3,429.8L50.7,420.5L27.4,437.4L1.3,415.6Z"></path><path d="M588.6,568.4L590.8,552.1L598.9,545L595.4,507.4L600,475.8L617.3,483.2L655.4,473.7L686.5,472.5L709.6,490.1L709.7,511.8L725.9,521.9L719.1,540.9L701.8,556.2L670.7,561.8L653.3,568.3L659.2,587.9L644.1,597.5L617.5,587L601.3,594.5Z"></path><path d="M390.9,542.2L402.5,539.5L407.1,548.7L424.4,556.6L427.9,545.4L440.6,545.1L477.6,519.8L469.5,529.6L481,545.3L476.4,550.7L477.5,565.6L462.4,589.6L457.6,632.4L441.4,631.6L441.5,614.7L433.5,589.5L411.6,566.7L390.8,559.1Z"></path><path d="M511.5,305.9L533.3,301.5L555.1,303.2L560.8,306.3L595.2,343.9L596.4,351L587.2,357.8L560.8,401.6L565.4,421.9L548.1,428.7L513.6,421.2L494.1,404.5L499.8,381.2L505.7,333.3L514.9,321.5Z"></path><path d="M-91.8,521L-76.8,520.3L-85.8,508.9L-79.8,497.1L-19.5,485.8L8.1,486.9L31.1,491.4L30.9,503.6L43.6,506.2L53.7,521.3L52.4,603.3L46.3,622.2L46.9,655.5L40.8,676.8L-82.2,673.8L-78.7,559.6L-90.3,557.6L-85.2,537.4Z"></path><path d="M614.4,125.1L618.9,90.5L633.7,83.7L654.2,81.6L656.5,91.8L695.2,101.5L720.5,128.1L720.7,168.2L720.7,177L708.2,191.6L676.3,203.3L630.5,193.9L614.5,186.8L608.8,174Z"></path><path d="M293.5,577.5L318.9,581.7L335.3,565.2L366.6,552.9L366.7,538L390.9,542.2L390.8,559.1L411.6,566.7L433.5,589.5L441.5,614.7L441.4,631.6L457.6,632.4L457.5,685.9L306.5,684.8L289.1,684.6Z"></path><path d="M310,402.6L339.9,401.5L354.8,411.1L346.2,487.7L348.4,510.1L360.9,537.3L366.7,538L366.6,552.9L335.3,565.2L318.9,581.7L293.5,577.5L287.9,554.7L283.2,563.5L268.3,557.2L262.8,522.2L251.3,516.4L252.6,502.8L263,498.2L287.5,474L294.6,451.6L299.6,406.6Z"></path><path d="M494.8,35.2L567.6,39.7L626.7,42.3L618.9,90.5L614.4,125.1L566.5,119.7L507.2,112.2L499.3,97.3L487.9,95.2Z"></path><path d="M204,105.8L240.3,131.3L245.9,140.5L269.9,135.3L272.1,141.8L246.4,197.2L241.5,235.4L228.7,248.9L224,268.2L182.7,266L189,224.7L193.6,215.9L181.2,201.9L189.3,192.5L180.3,187.3L191.8,178.3L193.1,165L164.6,157.6L150.9,158.1L153.4,145.2L185.7,118.2L194.7,121Z"></path></g>
+<path d="M477.6,519.8L482.3,483.5L481.3,433L481.4,410.6L494.1,404.5L513.6,421.2L548.1,428.7L565.4,421.9L574.6,437.8L576.9,456.2L600,475.8L595.4,507.4L598.9,545L590.8,552.1L588.6,568.4L567.7,557.2L559.6,558.2L548.1,547L508.8,539.5L476.4,550.7L481,545.3L469.5,529.6Z" fill="{{map.Coffee.fill}}" stroke="#111111" stroke-width="{{map.Coffee.stroke}}" onClick="{{map.Coffee.pick}}" style="cursor: pointer"><title>Coffee County</title></path><path d="M175.4,301.5L182.7,266L224,268.2L228.3,290.3L264.1,265.5L307.6,272.3L362.4,299.9L360,320.5L366.7,344.3L364.2,370.1L348.2,369.6L335.3,396.7L339.9,401.5L310,402.6L289.3,395.3L228.6,366.6L171.4,344.2Z" fill="{{map.Williamson.fill}}" stroke="#111111" stroke-width="{{map.Williamson.stroke}}" onClick="{{map.Williamson.pick}}" style="cursor: pointer"><title>Williamson County</title></path><path d="M269.9,135.3L275.6,133L298.3,148.5L320.1,126.9L331.4,151.8L356.3,173.3L356.2,186.6L371.1,190.4L377.8,218.6L391.4,231.9L395.9,247.8L392.4,264.8L386.7,253.2L378.6,273.5L364.8,284.3L362.4,299.9L307.6,272.3L264.1,265.5L228.3,290.3L224,268.2L228.7,248.9L241.5,235.4L246.4,197.2L272.1,141.8Z" fill="{{map.Davidson.fill}}" stroke="#111111" stroke-width="{{map.Davidson.stroke}}" onClick="{{map.Davidson.pick}}" style="cursor: pointer"><title>Davidson County</title></path><path d="M371.1,190.4L387.2,160.6L396.3,169.5L417,155L436.3,165.3L439.8,149L450,157.5L445.5,164.6L464.9,164.4L470.6,150.5L480.8,167.1L482,154.9L494.6,152.6L516.2,170.9L541.3,253.7L555.1,303.2L533.3,301.5L511.5,305.9L509.2,302.1L479.4,303.1L456.4,293.5L395.9,247.8L391.4,231.9L377.8,218.6Z" fill="{{map.Wilson.fill}}" stroke="#111111" stroke-width="{{map.Wilson.stroke}}" onClick="{{map.Wilson.pick}}" style="cursor: pointer"><title>Wilson County</title></path><path d="M362.4,299.9L364.8,284.3L378.6,273.5L386.7,253.2L392.4,264.8L395.9,247.8L456.4,293.5L479.4,303.1L509.2,302.1L511.5,305.9L514.9,321.5L505.7,333.3L499.8,381.2L494.1,404.5L481.4,410.6L481.3,433L450.3,420L427.2,436.2L423.8,424.7L401.9,422.5L395.1,410.3L356,405L354.8,411.1L339.9,401.5L335.3,396.7L348.2,369.6L364.2,370.1L366.7,344.3L360,320.5Z" fill="{{map.Rutherford.fill}}" stroke="#111111" stroke-width="{{map.Rutherford.stroke}}" onClick="{{map.Rutherford.pick}}" style="cursor: pointer"><title>Rutherford County</title></path><path d="M40,31.6L136.7,31.7L207.2,32.3L201.1,63.4L205.6,68.5L204,105.8L194.7,121L185.7,118.2L153.4,145.2L150.9,158.1L145.2,161.7L79.1,152L55.2,148.9L54.2,138.7Z" fill="{{map.Montgomery.fill}}" stroke="#111111" stroke-width="{{map.Montgomery.stroke}}" onClick="{{map.Montgomery.pick}}" style="cursor: pointer"><title>Montgomery County</title></path><path d="M354.8,411.1L356,405L395.1,410.3L401.9,422.5L423.8,424.7L427.2,436.2L450.3,420L481.3,433L482.3,483.5L477.6,519.8L440.6,545.1L427.9,545.4L424.4,556.6L407.1,548.7L402.5,539.5L390.9,542.2L366.7,538L360.9,537.3L348.4,510.1L346.2,487.7Z" fill="{{map.Bedford.fill}}" stroke="#111111" stroke-width="{{map.Bedford.stroke}}" onClick="{{map.Bedford.pick}}" style="cursor: pointer"><title>Bedford County</title></path>
+<g font-family="'Plus Jakarta Sans', Inter, sans-serif" font-weight="800" font-size="14" text-anchor="middle" style="pointer-events: none"><text x="535.7" y="488.8" fill="{{map.Coffee.label}}">COFFEE</text><text x="272.9" y="328.3" fill="{{map.Williamson.label}}">WILLIAMSON</text><text x="310.2" y="219.8" fill="{{map.Davidson.label}}">DAVIDSON</text><text x="465.4" y="227.1" fill="{{map.Wilson.label}}">WILSON</text><text x="427" y="349.4" fill="{{map.Rutherford.label}}">RUTHERFORD</text><text x="121.8" y="88.6" fill="{{map.Montgomery.label}}">MONTGOMERY</text><text x="412.4" y="479.4" fill="{{map.Bedford.label}}">BEDFORD</text></g>
+</svg>
+<figcaption style="padding-top: 12px; display: flex; flex-wrap: wrap; gap: 10px 20px; align-items: center; font-size: 13px; color: #111111">
+<span style="font-weight: 600">{{indLabel}}, 2024</span>
+<sc-for list="{{legend}}" as="lg" hint-placeholder-count="4"><span style="display: inline-flex; align-items: center; gap: 6px"><span style="width: 14px; height: 14px; background: {{lg.color}}; border: 1px solid #111111"></span>{{lg.label}}</span></sc-for>
+<span>County boundaries: U.S. Census Bureau (via us-atlas)</span>
+</figcaption>
+</figure>
+<div style="flex: 2 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 22px">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px">
+<h3 style="font: 700 22px/1.25 'Plus Jakarta Sans', Inter, sans-serif; margin: 0 0 14px; color: #111111; margin: 0">{{sel.name}}</h3>
+<sc-if value="{{sel.isCounty}}" hint-placeholder-val="{{false}}"><button type="button" onClick="{{showAll}}" style="min-height: 44px; padding: 0 16px; border: 1.5px solid #111111; border-radius: 999px; background: #FFFFFF; color: #111111; font: 600 14px Inter, sans-serif; cursor: pointer">Show all counties</button></sc-if>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px">
+<div style="border-top: 3px solid #2E7D32; padding-top: 14px"><p style="font: 700 36px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; margin: 0 0 6px; font-variant-numeric: tabular-nums">{{sel.h1}}</p><p style="margin: 0; font-size: 14px; line-height: 1.4; color: #111111">{{sel.h1Label}}</p></div>
+<div style="border-top: 3px solid #2E7D32; padding-top: 14px"><p style="font: 700 36px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; margin: 0 0 6px; font-variant-numeric: tabular-nums">{{sel.h2}}</p><p style="margin: 0; font-size: 14px; line-height: 1.4; color: #111111">{{sel.h2Label}}</p></div>
+</div>
+<dl style="margin: 0; display: flex; flex-direction: column">
+<sc-for list="{{sel.rows}}" as="d" hint-placeholder-count="4"><div style="display: flex; justify-content: space-between; gap: 16px; padding: 12px 0; border-bottom: 1px solid #E5E9E3"><dt style="font-size: 15px; color: #111111">{{d.label}}</dt><dd style="margin: 0; font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">{{d.value}}</dd></div></sc-for>
+</dl>
+<div>
+<p style="margin: 0 0 8px; font: 600 13px/1 Inter, sans-serif; letter-spacing: .08em; text-transform: uppercase; color: #2E7D32">Benchmarks, 2024</p>
+<table style="width: 100%; border-collapse: collapse; font-size: 14px; color: #111111">
+<thead><tr><th scope="col" style="padding: 6px 0; font-size: 13px; font-weight: 600; text-align: left; border-bottom: 1px solid #E5E9E3"></th><th scope="col" style="padding: 6px 0; font-size: 13px; font-weight: 600; text-align: right; border-bottom: 1px solid #E5E9E3">Overall</th><th scope="col" style="padding: 6px 0; font-size: 13px; font-weight: 600; text-align: right; border-bottom: 1px solid #E5E9E3">Children</th></tr></thead>
+<tbody><tr><td style="padding: 6px 0; border-bottom: 1px solid #E5E9E3">Tennessee</td><td style="padding: 6px 0; text-align: right; border-bottom: 1px solid #E5E9E3">16.3%</td><td style="padding: 6px 0; text-align: right; border-bottom: 1px solid #E5E9E3">22.0%</td></tr>
+<tr><td style="padding: 6px 0; border-bottom: none">United States</td><td style="padding: 6px 0; text-align: right; border-bottom: none">15.5%</td><td style="padding: 6px 0; text-align: right; border-bottom: none">20.9%</td></tr></tbody>
+</table>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<section style="padding: 80px 0; border-top: 1px solid #E5E9E3">
+<div class="wrap">
+<p class="eyebrow">County Comparison</p>
+<h2 class="h2">How Middle Tennessee counties compare.</h2>
+<p class="lead" style="margin-bottom: 36px">{{chart.lead}}</p>
+<figure style="margin: 0 0 48px; max-width: 820px">
+<figcaption style="margin: 0 0 18px; font: 700 18px/1.3 'Plus Jakarta Sans', Inter, sans-serif; color: #111111">{{indLabel}} by county, 2024</figcaption>
+<div role="img" aria-label="{{chart.aria}}" style="position: relative">
+<div aria-hidden="true" style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{chart.bars}}" as="b" hint-placeholder-count="7"><div onClick="{{b.pick}}" style="display: grid; grid-template-columns: 110px 1fr 56px; align-items: center; gap: 12px; cursor: pointer">
+<span style="font-size: 15px; color: #111111; font-weight: {{b.weight}}">{{b.name}}</span>
+<span style="position: relative; height: 24px"><span style="position: absolute; left: 0; top: 0; bottom: 0; width: {{b.width}}; background: {{b.color}}; border-radius: 0 4px 4px 0"></span></span>
+<span style="font-size: 15px; font-weight: 600; color: #111111; text-align: right; font-variant-numeric: tabular-nums">{{b.value}}</span>
+</div></sc-for>
+</div>
+<sc-if value="{{chart.hasRef}}" hint-placeholder-val="{{true}}"><div aria-hidden="true" style="position: absolute; top: -6px; bottom: -6px; left: {{chart.refLeft}}; border-left: 2px dashed #111111"></div></sc-if>
+</div>
+<p style="margin: 14px 0 0; font-size: 14px; color: #111111">{{chart.note}}</p>
+</figure>
+<div style="overflow-x: auto">
+<table style="width: 100%; min-width: 760px; border-collapse: collapse; font: 400 15px/1.4 Inter, sans-serif; color: #111111">
+<caption style="text-align: left; padding: 0 0 12px; font: 700 18px/1.3 'Plus Jakarta Sans', Inter, sans-serif">All seven counties, Tennessee and the United States (2024)</caption>
+<thead><tr><th scope="col">Area</th><th scope="col" style="text-align: right">Food insecurity</th><th scope="col" style="text-align: right">Child food insecurity</th><th scope="col" style="text-align: right">Poverty rate</th><th scope="col" style="text-align: right">Food-insecure people</th><th scope="col" style="text-align: right">Population</th></tr></thead>
+<tbody>
+<sc-for list="{{rows}}" as="r" hint-placeholder-count="9"><tr onClick="{{r.pick}}" style="background: {{r.bg}}; font-weight: {{r.weight}}; cursor: {{r.cursor}}"><td>{{r.name}}</td><td style="text-align: right">{{r.fi}}</td><td style="text-align: right">{{r.cfi}}</td><td style="text-align: right">{{r.pov}}</td><td style="text-align: right">{{r.fiN}}</td><td style="text-align: right">{{r.pop}}</td></tr></sc-for>
+</tbody>
+</table>
+</div>
+<p style="margin: 16px 0 0; font-size: 13px; line-height: 1.6; color: #111111">Sources: food insecurity and child food insecurity, Feeding America Map the Meal Gap 2026 (2024 data) via Vanderbilt University Medical Center, Healthy Communities Network; poverty rate, U.S. Census Bureau American Community Survey 5-year estimates, 2020–2024; population, U.S. Census Bureau Vintage 2024 estimates. N/A = not shown here.</p>
+</div>
+</section>
+
+<section style="padding: 80px 0; border-top: 1px solid #E5E9E3">
+<div class="wrap">
+<p class="eyebrow">From Our White Paper</p>
+<h2 class="h2">What the research shows.</h2>
+<p class="lead" style="max-width: none; margin-bottom: 40px; color: #111111; font-size: 20px">Hunger in our region is uneven, it is rising, and it follows learners from grade school into college.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: 32px 40px">
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">29%</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">of Black residents in Davidson County faced food insecurity in 2024, nearly double the county rate.</p></div>
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">128,000</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">Nashville urban-core residents live in food desert areas, about 1 in 4.</p></div>
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">15.8%</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">Davidson County food insecurity in 2024, up from 10.4% in 2021.</p></div>
+<div style="border-top: 3px solid #2E7D32; padding: 20px 0 0"><p style="margin: 0 0 12px; font: 700 44px/1 'Plus Jakarta Sans', Inter, sans-serif; color: #2E7D32; font-variant-numeric: tabular-nums">23%</p><p style="margin: 0; font-size: 16px; line-height: 1.5; color: #111111">of U.S. college students faced food insecurity in 2020, about 3.8 million.</p></div>
+</div>
+<p style="margin: 32px 0 0; font-size: 13px; line-height: 1.6; color: #111111">Sources: Feeding America data via Vanderbilt University Medical Center, Healthy Communities Network (2024); Metro Nashville Mayor’s Office of Economic Opportunity; U.S. Government Accountability Office, GAO-24-107074.</p>
+</div>
+</section>
+
+<dc-import name="ModernFooter" hint-size="100%,560px"></dc-import>
+</div>
+</template>
+<script src="/runtime.js"></script>
+<script>
+LB.define("ModernNav", function (DCLogic) {
+
+class Component extends DCLogic {
+  renderVals() {
+    const a = this.props.active ?? 'home';
+    const items = [
+      ['home', 'Home', '/'],
+      ['about', 'About', '/about'],
+      ['programs', 'Programs', '/programs'],
+      ['market', 'Farmers Market', '/farmers-market'],
+      ['impact', 'Community Data', '/community-data'],
+      ['partners', 'Partnerships', '/partnerships'],
+      ['involved', 'Get Involved', '/get-involved']
+    ];
+    return { links: items.map(([id, label, href]) => ({ label, href, on: id === a, off: id !== a })) };
+  }
+}
+
+return Component;
+});
+LB.define("ModernFooter", function (DCLogic) {
+
+class Component extends DCLogic {
+  renderVals() { return { showCta: this.props.showCta ?? true }; }
+}
+
+return Component;
+});
+LB.define("ModernImpact", function (DCLogic) {
+
+class Component extends DCLogic {
+  constructor(props) { super(props); this.state = { geo: 'All counties', ind: 'fi' }; }
+  renderVals() {
+    const D = {"Bedford": {"pop": 54228, "fi": 16.7, "fiN": 8730, "cfi": 22.9, "cfiN": 3030, "pov": 12.6}, "Coffee": {"pop": 61285, "fi": 18.6, "fiN": 11100, "cfi": 23.0, "cfiN": 3320, "pov": 17.4}, "Davidson": {"pop": 729505, "fi": 15.8, "fiN": 112860, "cfi": 21.9, "cfiN": 32520, "pov": 13.9, "notes": ["Food insecurity among Black residents was 29%, nearly double the county rate.", "The county rate rose from 10.4% in 2021 to 15.8% in 2024.", "About 128,000 residents of Nashville's urban core live in food desert areas (Metro Nashville)."]}, "Montgomery": {"pop": 246025, "fi": 15.6, "fiN": 36440, "cfi": 21.3, "cfiN": 13350, "pov": 11.3}, "Rutherford": {"pop": 376996, "fi": 13.8, "fiN": 49620, "cfi": 18.2, "cfiN": 16170, "pov": 9.3, "notes": ["Child food insecurity (18.2%) is well above the county's child poverty rate (10.7%), so hunger reaches families above the poverty line."]}, "Williamson": {"pop": 269136, "fi": 10.0, "fiN": 25920, "cfi": 9.9, "cfiN": 6660, "pov": 4.6}, "Wilson": {"pop": 169948, "fi": 12.2, "fiN": 19330, "cfi": 14.9, "cfiN": 5530, "pov": 8.0}};
+    const TN = { fi: 16.3, cfi: 22.0 }, US = { fi: 15.5, cfi: 20.9 };
+    const IND = { fi: { label: 'Food insecurity rate', short: 'food insecurity', max: 20, unit: 'people' },
+                  cfi: { label: 'Child food insecurity rate', short: 'child food insecurity', max: 25, unit: 'children' },
+                  pov: { label: 'Poverty rate', short: 'poverty', max: 20 } };
+    const names = Object.keys(D);
+    const fmt = (n) => n.toLocaleString('en-US');
+    const pct = (v) => v.toFixed(1) + '%';
+    const ord = ['highest', 'second highest', 'third highest', 'fourth highest', 'third lowest', 'second lowest', 'lowest'];
+    const ind = this.state.ind, I = IND[ind];
+    const geo = this.state.geo;
+    const county = geo === 'All counties' ? null : geo.replace(' County', '');
+    const pick = (n) => () => this.setState({ geo: (county === n ? 'All counties' : n + ' County') });
+    const sorted = names.slice().sort((a, b) => D[b][ind] - D[a][ind]);
+    const vals = names.map((n) => D[n][ind]);
+    const lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+    const shades = ['#E3F0DE', '#A9D39C', '#5FA75A', '#2E7D32'];
+    const step = (hi - lo) / 4 || 1;
+    const shadeOf = (v) => shades[Math.min(3, Math.floor((v - lo) / step))];
+    const map = {};
+    names.forEach((n) => {
+      const isSel = county === n;
+      const fill = county ? (isSel ? '#2E7D32' : '#E3F0DE') : shadeOf(D[n][ind]);
+      const dark = fill === '#2E7D32' || fill === '#5FA75A';
+      map[n] = { fill: fill, stroke: isSel ? 3 : 1.2, label: dark ? '#FFFFFF' : '#111111', pick: pick(n) };
+    });
+    const legend = county ? [{ color: '#2E7D32', label: 'Selected county' }, { color: '#E3F0DE', label: 'Other counties' }]
+      : [0, 1, 2, 3].map((k) => ({ color: shades[k], label: pct(lo + step * k) + ' to ' + pct(k === 3 ? hi : lo + step * (k + 1)) }));
+    const tot = (k) => names.reduce((a, n) => a + D[n][k], 0);
+    let sel;
+    if (county) {
+      const d = D[county];
+      sel = { name: county + ' County', heading: county + ' County, Tennessee.', isCounty: true,
+              h1: pct(d.fi), h1Label: 'Food insecurity, all ages', h2: pct(d.cfi), h2Label: 'Child food insecurity',
+              rows: [{ label: 'People facing food insecurity', value: fmt(d.fiN) }, { label: 'Children facing food insecurity', value: fmt(d.cfiN) },
+                     { label: 'Living below the poverty line', value: pct(d.pov) }, { label: 'Population, July 2024', value: fmt(d.pop) }] };
+    } else {
+      const r = (k) => pct(Math.min.apply(null, names.map((n) => D[n][k]))) + ' to ' + pct(Math.max.apply(null, names.map((n) => D[n][k])));
+      sel = { name: 'All seven counties', heading: 'Food insecurity across seven Middle Tennessee counties.', isCounty: false,
+              h1: fmt(tot('fiN')), h1Label: 'People facing food insecurity', h2: fmt(tot('cfiN')), h2Label: 'Children facing food insecurity',
+              rows: [{ label: 'Food insecurity, by county', value: r('fi') }, { label: 'Child food insecurity, by county', value: r('cfi') },
+                     { label: 'Poverty rate, by county', value: r('pov') }, { label: 'Combined population, July 2024', value: (tot('pop') / 1e6).toFixed(1) + ' million' }] };
+    }
+    const pts = [];
+    if (county) {
+      const d = D[county], rank = sorted.indexOf(county);
+      pts.push(county + ' County\'s ' + I.short + ' rate was ' + pct(d[ind]) + (ind === 'pov' ? ' (ACS 2020–2024)' : ' in 2024') + ', the ' + ord[rank] + ' of the seven counties.');
+      if (TN[ind] !== undefined) {
+        const diff = d[ind] - TN[ind];
+        pts.push(Math.abs(diff) < 0.05 ? 'That matches the Tennessee rate of ' + pct(TN[ind]) + '.'
+          : 'That is ' + Math.abs(diff).toFixed(1) + ' points ' + (diff > 0 ? 'above' : 'below') + ' the Tennessee rate of ' + pct(TN[ind]) + '.');
+      }
+      pts.push('About ' + fmt(d.fiN) + ' people, including ' + fmt(d.cfiN) + ' children, faced food insecurity.');
+      if (ind !== 'pov') pts.push(pct(d.pov) + ' of residents lived below the poverty line.');
+      (d.notes || []).forEach((t) => pts.push(t));
+    } else {
+      pts.push('About ' + fmt(tot('fiN')) + ' people across the seven counties faced food insecurity in 2024, including ' + fmt(tot('cfiN')) + ' children.');
+      pts.push(I.label + ' ranged from ' + pct(D[sorted[6]][ind]) + ' in ' + sorted[6] + ' to ' + pct(D[sorted[0]][ind]) + ' in ' + sorted[0] + '.');
+      if (TN[ind] !== undefined) {
+        const above = names.filter((n) => D[n][ind] > TN[ind]);
+        pts.push(above.length + ' of the seven counties were above the Tennessee rate of ' + pct(TN[ind]) + (above.length ? ': ' + above.join(', ') + '.' : '.'));
+      }
+      pts.push('Davidson had the most people facing food insecurity: ' + fmt(D.Davidson.fiN) + ', about ' + Math.round(D.Davidson.fiN / tot('fiN') * 100) + '% of the seven-county total.');
+    }
+    const sum = { title: (county ? county + ' County' : 'All seven counties') + ': ' + I.label.toLowerCase(), points: pts.map((t) => ({ text: t })) };
+    const bars = sorted.map((n) => ({ name: n, value: pct(D[n][ind]), width: (D[n][ind] / I.max * 100).toFixed(1) + '%',
+      color: county && county !== n ? '#A9D39C' : '#2E7D32', weight: county === n ? 700 : 400, pick: pick(n) }));
+    const hasRef = TN[ind] !== undefined;
+    const chart = { bars: bars, hasRef: hasRef,
+      refLeft: hasRef ? 'calc(122px + (100% - 190px) * ' + (TN[ind] / I.max).toFixed(4) + ')' : '0',
+      note: (hasRef ? 'Dashed line: Tennessee rate, ' + pct(TN[ind]) + '. ' : '') + 'Scale runs from 0% to ' + I.max + '%. Click a bar to select that county.',
+      lead: 'In 2024, ' + I.short + ' across these counties ranged from ' + pct(D[sorted[6]][ind]) + ' in ' + sorted[6] + ' to ' + pct(D[sorted[0]][ind]) + ' in ' + sorted[0] + '.',
+      aria: I.label + ' by county, 2024: ' + sorted.map((n) => n + ' ' + pct(D[n][ind])).join(', ') + '.' };
+    const rows = sorted.map((n) => ({ name: n + ' County', fi: pct(D[n].fi), cfi: pct(D[n].cfi), pov: pct(D[n].pov), fiN: fmt(D[n].fiN), pop: fmt(D[n].pop),
+      bg: county === n ? 'rgba(46, 125, 50, 0.12)' : 'transparent', weight: county === n ? 700 : 400, cursor: 'pointer', pick: pick(n) }))
+      .concat([{ name: 'Tennessee', fi: pct(TN.fi), cfi: pct(TN.cfi), pov: 'N/A', fiN: 'N/A', pop: 'N/A', bg: 'transparent', weight: 400, cursor: 'default', pick: () => {} },
+               { name: 'United States', fi: pct(US.fi), cfi: pct(US.cfi), pov: 'N/A', fiN: 'N/A', pop: 'N/A', bg: 'transparent', weight: 400, cursor: 'default', pick: () => {} }]);
+    return {
+      geo: geo, ind: ind, pop: ind === 'cfi' ? 'children' : 'all', indLabel: I.label,
+      pickGeo: (e) => this.setState({ geo: e.target.value }),
+      pickInd: (e) => this.setState({ ind: e.target.value }),
+      pickPop: (e) => this.setState({ ind: e.target.value === 'children' ? 'cfi' : (this.state.ind === 'cfi' ? 'fi' : this.state.ind) }),
+      showAll: () => this.setState({ geo: 'All counties' }),
+      map: map, legend: legend, sel: sel, sum: sum, chart: chart, rows: rows
+    };
+  }
+}
+
+return Component;
+});
+LB.mount(document.getElementById('app'), "ModernImpact", {});
+</script>
+</body>
+</html>
